@@ -1,16 +1,33 @@
 <div align="center">
   <img src="Ben-square.jpeg" width="180" style="border-radius: 50%;" alt="Ben Van Aken" />
   <h1>Hi, I'm Ben 👋</h1>
-  <p><strong>Entrepreneur · Software Engineer · Originally from Belgium 🇧🇪, living in the Philippines 🇵🇭</strong></p>
+  <p><strong>Founder & CEO | CTO of <a href="https://swiftbusiness.studio">Swift Business Studio</a></strong></p>
+  <p>Building Swift Business Studio: run your company on iPhone, iPad and Mac.<br/>One account, one set of company data.</p>
+  <p>Originally from Belgium 🇧🇪, living in the Philippines 🇵🇭</p>
 </div>
 
 ---
 
 ## About Me
 
-I'm a founder and software engineer originally from Bornem, Belgium, now living happily with my family in Davao, Philippines. I build products and companies across software development, AI, and marketing — all under the **Swiftly** brand.
+I'm a founder and software engineer originally from Bornem, Belgium, now living happily with my family in Davao, Philippines. Today I'm building **[Swift Business Studio](https://swiftbusiness.studio)**: native business apps for iPhone, iPad and Mac, built in Swift end to end. Before that I founded the **Swiftly** companies across software development, AI, and marketing.
 
-## Companies I Founded
+## Swift Business Studio
+
+One account and one set of company data across every app: set up your company once, and every app follows it.
+
+| App | What it does |
+|-----|-------------|
+| [Admin](https://swiftbusiness.studio/en/apps/admin) | Manage your company, people and permissions |
+| [CRM](https://swiftbusiness.studio/en/apps/crm) | Know your customers |
+| [Sales](https://swiftbusiness.studio/en/apps/sales) | Quote and sell |
+| [Projects](https://swiftbusiness.studio/en/apps/projects) | Plan and deliver projects |
+| [Timesheets](https://swiftbusiness.studio/en/apps/timesheets) | Track your time |
+| [Bills](https://swiftbusiness.studio/en/apps/bills) | Invoice and get paid, with Peppol e-invoicing |
+
+In development: Approvals, Expenses, Purchase, Accounting, Banking and Payments, and Migration Assistant.
+
+## Other Companies I Founded
 
 | Company | What it does |
 |---------|-------------|
@@ -36,6 +53,6 @@ I'm a founder and software engineer originally from Bornem, Belgium, now living 
 
 ## Connect
 
-- 🌐 [swiftly-workspace.com](https://swiftly-workspace.com)
+- 🌐 [swiftbusiness.studio](https://swiftbusiness.studio)
 - 💼 [LinkedIn](https://www.linkedin.com/in/ben-van-aken/)
 - 🐦 [@Mr_Swiftly](https://x.com/Mr_Swiftly)
